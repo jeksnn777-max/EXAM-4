@@ -302,3 +302,144 @@ body {
     width: 100%;
     height: auto;
 }
+
+
+
+
+
+.n15 {
+    width: 75%;
+    min-height: 400px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 50% 40%;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.n16 img {
+    width: 100%;
+    height: auto;
+}
+
+.n17 p:first-child {
+    color: #ff795e;
+    background-color: #ffebe5;
+    padding: 6px 10px;
+    font-size: 11px;
+    display: inline-block;
+    border-radius: 4px;
+}
+
+.n17 h2 {
+    font-size: 22px;
+    margin-top: 20px;
+    color: #293b79;
+}
+
+.n18 {
+    width: 85%;
+    min-height: 220px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.n19 {
+    width: 100%;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+}
+
+.n19 img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    object-fit: contain;
+    margin-left: 700px;
+}
+
+.n20 {
+    position: relative;
+    z-index: 2;
+    width: 75%;
+    text-align: center;
+}
+
+.n20 h2 {
+    font-size: 35px;
+    color: #293b79;
+    margin-left: -600px;
+    margin-top: 30px;
+}
+
+.n21 {
+    width: 85%;
+    min-height: 350px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 28% 42% 25%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.n22 h2 {
+    color: #293b79;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.n22 p { 
+    font-size: 12px;
+    margin-bottom: 25px;
+    color: #8c92ac;
+}
+
+.n23 {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.n23 p {
+    color: #687b9b;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.n24 {
+    width: 100%;
+}
+
+.n25, .n26 {
+    padding: 15px;
+    border-bottom: 1px solid #eef0f5;
+    cursor: pointer;
+}
+
+.n25 h4, .n26 h4 {
+    font-size: 13px;
+    color: #293b79;
+}
+
+.n25 p {
+    color: #9aabc0;
+    font-size: 11px;
+    line-height: 18px;
+    margin-top: 12px;
+}
+
+.n27 {
+    width: 100%;
+}
+
+.n27 img {
+    width: 100%;
+    height: auto;
+    margin-top: 80px;
+}
