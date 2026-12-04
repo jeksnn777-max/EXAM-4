@@ -161,3 +161,144 @@ body {
     height: 65px;
     object-fit: contain;
 }
+
+
+
+.n6 {
+    width: 48%;
+}
+
+.n6 img {
+    width: 100%;
+    height: auto;
+}
+
+.n7 {
+    width: 82%;
+    min-height: 130px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.n7 img {
+    width: 20%;
+    height: 65px;
+    object-fit: contain;
+}
+
+.n8 {
+    width: 85%;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: 18% 35% 35%;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.n9 img {
+    width: 100%;
+    height: auto;
+}
+
+.n10 h2 {
+    font-size: 25px;
+    color: #293b79;
+    margin-bottom: 15px;
+}
+
+.n10 p {
+    font-size: 13px;
+    color: #99aabd;
+    line-height: 22px;
+}
+
+.n10 img {
+    width: 100%;
+    margin-top: 35px;
+}
+
+.n11 {
+    padding-right: 20px;
+}
+
+.n11 p:first-child {
+    color: #ff795e;
+    padding: 6px 12px;
+    font-size: 11px;
+    display: inline-block;
+    background: #ffebe5;
+    border-radius: 4px;
+}
+
+.n11 h3 {
+    font-size: 20px;
+    margin-top: 25px;
+    color: #293b79;
+}
+
+.n11 div,
+.n13 div,
+.n17 div {
+    width: 60px;
+    height: 3px;
+    background-color: #ffca66;
+    margin: 12px 0;
+}
+
+.n11 p,
+.n13 p,
+.n17 p {
+    font-size: 12px;
+    color: #98aabd;
+    line-height: 23px;
+    margin-top: 15px;
+}
+
+.n11 button,
+.n13 button,
+.n17 button {
+    background-color: #ffce70;
+    color: #293b79;
+    border: none;
+    padding: 12px 18px;
+    margin-top: 25px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.n12 {
+    width: 75%;
+    min-height: 420px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 40% 50%;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.n13 button {
+   background-color: #e2f8f6;
+   color: #169c92;
+   padding: 6px 10px;
+   font-size: 11px;
+   border: none;
+   border-radius: 4px;
+   cursor: pointer;
+}
+
+.n13 h2 {
+    font-size: 22px;
+    margin-top: 20px;
+    color: #293b79;
+}
+
+.n14 img {
+    width: 100%;
+    height: auto;
+}
