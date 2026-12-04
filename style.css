@@ -302,11 +302,6 @@ body {
     width: 100%;
     height: auto;
 }
-
-
-
-
-
 .n15 {
     width: 75%;
     min-height: 400px;
@@ -730,4 +725,68 @@ body {
 .n62 .n63 {
   margin-top: 5px;
   width: 100%;
+}
+
+@media (max-width: 768px) {
+  .n1 {
+    padding: 0 15px;
+  }
+
+  .n2 {
+    display: none;  
+  }
+
+  .n3, .n8, .n12, .n15, .n18, .n21, .n28, .n31, .n40, .n41, .n50 {
+    display: flex;
+    flex-direction: column;
+    width: 92%;
+    margin: 30px auto;
+    gap: 25px;
+  }
+
+  .n4, .n6, .n8 div, .n12 div, .n15 div, .n20, .n24, .n29, .n30, .n32, .n34, .n42, .n48, .n51, .n59 {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .n4 h1 {
+    font-size: 26px;
+  }
+
+  .n5, .n33 {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .n5 input, .n33 input, .n5 button, .n33 button {
+    width: 100%;
+  }
+
+  .n7 img {
+    width: 45%;
+  }
+
+  .n19 {
+    position: static;
+  }
+
+  .n19 img, .n20 h2, .n30 img {
+    margin-left: 0;
+  }
+
+  .n20 h2 {
+    font-size: 24px;
+    margin-top: 10px;
+  }
+
+  .n29 h1 {
+    font-size: 36px;
+  }
+
+  .n54, .n58 {
+    flex-direction: column;
+    gap: 15px;
+  }
 }
