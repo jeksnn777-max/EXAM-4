@@ -552,3 +552,164 @@ body {
     height: auto;
     object-fit: contain;
 }
+
+.n35 {
+  padding: 60px 0;
+  position: relative;
+}
+
+.n37 {
+  text-align: center;
+  max-width: 480px;
+  margin: 0 auto 60px;
+}
+
+.n38 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #293b79;
+}
+
+.n40 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.n41 {
+  display: flex;
+  gap: 30px;
+}
+
+.n42 {
+  width: 280px;
+  background: #f5f7fb;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+}
+
+.n43 {
+  height: 200px;
+  width: 100%;
+}
+
+.n45 {
+  padding: 22px;
+}
+
+.n46 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.n47 {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.n48 {
+  width: 380px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: -10px 20px 50px rgba(45, 49, 93, 0.08);
+  padding: 15px;
+  border: 1px solid #f0f2f8;
+  overflow: hidden;
+}
+
+.n49 {
+  background-color: #edf0f7;
+  padding: 70px 0 50px;
+  position: relative;
+}
+
+.n50 {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.n51 {
+  max-width: 340px;
+}
+
+.n52 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #293b79;
+}
+
+.n53 {
+  font-size: 13px;
+  color: #8c92ac;
+  line-height: 1.7;
+  margin-bottom: 35px;
+}
+
+.n54 {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.n55 {
+  display: flex;
+  flex-direction: column;
+}
+
+.n56 {
+  font-size: 12px;
+  color: #8c92ac;
+  margin-bottom: 6px;
+}
+
+.n57 {
+  font-size: 13px;
+  font-weight: 500;
+  color: #2d315d;
+}
+
+.n58 {
+  display: flex;
+  gap: 35px;
+}
+
+.n58 p {
+  cursor: pointer;
+  color: #2d315d;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.n59 {
+  width: 390px;
+}
+
+.n60 {
+  background: #ffffff;
+  padding: 40px 35px;
+  border-radius: 8px;
+  box-shadow: 0 20px 50px rgba(45, 49, 93, 0.06);
+  position: relative;
+  overflow: hidden;
+  border-top: 4px solid #169c92;
+}
+
+.n60 h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #293b79;
+}
+
+.n60 p {
+  font-size: 12px;
+  color: #8c92ac;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
